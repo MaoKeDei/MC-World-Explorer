@@ -87,7 +87,7 @@
 
 ## 打开自己的存档
 
-1. 下载 Windows x64 便携版 ZIP，完整解压到可写文件夹。双击 `MC World Explorer.exe` 即可启动，包内已带 Java。保留 `app`、`runtime` 与 EXE 的相对位置。[正式发布下载](https://github.com/huang3337/MC-World-Explorer/releases/latest)
+1. 下载 Windows x64 便携版 ZIP，完整解压到可写文件夹。双击 `ChronLink World Explorer.exe` 即可启动，包内已带 Java。保留 `app`、`runtime` 与 EXE 的相对位置。[正式发布下载](https://github.com/MaoKeDei/MC-World-Explorer/releases/latest)
 2. 点击「选择目录」，选游戏目录、整合包实例、存档目录或单个世界。选择世界后，可切换维度，定位出生点、玩家或已保存的地点。
 3. 在「图层与标记」查看地表或指定高度带。需要分享地图时，可导出当前视口，也可以按坐标指定范围导出 PNG。
 

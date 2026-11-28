@@ -1,6 +1,6 @@
-MC World Explorer
+竹络｜世界查看器（ChronLink World Explorer）
 
-完整解压后运行 MC World Explorer.exe。请保留 app 和 runtime 目录，无需另装 Java。
+完整解压后运行 ChronLink World Explorer.exe。请保留 app 和 runtime 目录，无需另装 Java。
 选择存档目录，在地图中浏览、定位，或选择区域生成独立三维预览。
 
 三维操作：点击画面捕获鼠标；WASD 移动，Space/Shift 升降，Alt 切换捕获，Esc 释放鼠标。
@@ -16,4 +16,4 @@ MC World Explorer
 独立插件进程不是权限沙箱，请仅安装可信插件。
 
 文件名含 SNAPSHOT 的包为本地候选，不是正式发布版本。
-项目与使用文档：https://github.com/huang3337/MC-World-Explorer
+项目与使用文档：https://github.com/MaoKeDei/MC-World-Explorer

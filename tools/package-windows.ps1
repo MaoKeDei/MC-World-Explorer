@@ -10,7 +10,7 @@ param(
 $ErrorActionPreference = 'Stop'
 $projectRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
 $outputRoot = Join-Path (Join-Path $projectRoot 'build') $OutputName
-$appName = 'MC World Explorer'
+$appName = 'ChronLink World Explorer'
 $appImage = Join-Path $outputRoot $appName
 $taskJdk = if ($env:JAVA_HOME) { $env:JAVA_HOME } else {
     Split-Path -Parent (Split-Path -Parent (Get-Command javac -ErrorAction Stop).Source)
@@ -94,7 +94,7 @@ try {
     $version = $mainJar.BaseName.Substring('MC-World-Explorer-'.Length)
     if ($version -notmatch '^\d+\.\d+\.\d+(-SNAPSHOT)?$') { throw "Unexpected application version: $version" }
     $nativeVersion = $version -replace '-SNAPSHOT$', ''
-    $zipPath = Join-Path $outputRoot "MC-World-Explorer-$version-windows-x64.zip"
+    $zipPath = Join-Path $outputRoot "ChronLink-World-Explorer-$version-windows-x64.zip"
     $checksumPath = "$zipPath.sha256"
     if ((Get-Item -LiteralPath $buildRoot -Force).Attributes -band [IO.FileAttributes]::ReparsePoint) { throw 'Refusing linked build directory.' }
     if (Test-Path -LiteralPath $outputRoot) {
@@ -109,7 +109,7 @@ try {
         if (Test-Path -LiteralPath $target) { Remove-Item -LiteralPath $target -Recurse -Force }
     }
     & $jpackage --type app-image --name $appName --app-version $nativeVersion `
-        --vendor 'MC World Explorer' --description 'Read-only Minecraft world explorer' `
+        --vendor 'MaoKeDei' --description 'ChronLink world viewer, based on MC World Explorer 0.8.1 (GPL-3.0)' `
         --input $inputDir --main-jar $mainJar.Name --main-class 'com.mcworldexplorer.Launcher' `
         --icon (Join-Path $PSScriptRoot 'windows\mc-world-explorer.ico') --dest $outputRoot `
         --add-modules 'java.se,jdk.unsupported,jdk.crypto.ec' --jlink-options '--strip-debug --no-header-files --no-man-pages' `
