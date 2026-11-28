@@ -33,7 +33,7 @@ public class App extends Application {
         controller.setDocumentOpener(getHostServices()::showDocument);
         Scene scene = new Scene(root, DEFAULT_WIDTH, DEFAULT_HEIGHT);
         stage.setScene(scene);
-        stage.setTitle("MC World Explorer");
+        stage.setTitle("竹络｜世界查看器");
         URL iconLocation = App.class.getResource("/images/mc-world-explorer.png");
         if (iconLocation == null) {
             LOGGER.warn("Application window icon is missing: /images/mc-world-explorer.png");

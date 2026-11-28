@@ -52,7 +52,7 @@ final class AboutDialog {
     private static final String AUTHOR = "huang3337";
     private static final String BILIBILI_NAME = "驯鹿也不会寻路";
     private static final double AVATAR_SIZE = 48;
-    private static final String DESCRIPTION = "无需启动 Minecraft，即可只读浏览 Java 版存档、二维地图与已加载区域的三维场景。";
+    private static final String DESCRIPTION = "无需启动 Minecraft，即可只读浏览 Java 版存档、二维地图与已加载区域的三维场景。本分支由竹络维护，基于 MC World Explorer 0.8.1（GPL-3.0）。";
 
     private AboutDialog() { }
 
@@ -63,7 +63,7 @@ final class AboutDialog {
     static Dialog<Void> create(Window owner, Consumer<String> openDocument) {
         var dialog = new Dialog<Void>();
         if (owner != null) dialog.initOwner(owner);
-        dialog.setTitle("关于 MC World Explorer");
+        dialog.setTitle("关于 竹络｜世界查看器");
         dialog.setResizable(true);
         VBox card = createAboutCard(
                 openDocument,
@@ -100,7 +100,7 @@ final class AboutDialog {
         Objects.requireNonNull(onRequestRepoConfirm, "onRequestRepoConfirm");
         Objects.requireNonNull(onClose, "onClose");
 
-        var title = label("MC World Explorer");
+        var title = label("竹络｜世界查看器");
         title.getStyleClass().add("world-name");
         String version = AppVersion.currentVersionString();
         var versionLabel = label("版本 " + version);

@@ -30,14 +30,14 @@ public final class Launcher {
     private static void showStartupError(Exception exception) {
         String message = "无法在程序目录中创建日志文件：\n"
                 + exception.getMessage()
-                + "\n\n请将 MC World Explorer 移动到普通可写目录后重试。";
+                + "\n\n请将「竹络｜世界查看器」移动到普通可写目录后重试。";
         System.err.println(message);
 
         try {
             Platform.startup(() -> {
                 try {
                     Alert alert = new Alert(Alert.AlertType.ERROR);
-                    alert.setTitle("MC World Explorer");
+                    alert.setTitle("竹络｜世界查看器");
                     alert.setHeaderText("程序目录不可写");
                     alert.setContentText(message);
                     alert.showAndWait();
