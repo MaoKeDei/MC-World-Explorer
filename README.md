@@ -1,4 +1,4 @@
-> **这是竹络（ChronLink）维护的分支**：基于 [`huang3337/MC-World-Explorer`](https://github.com/huang3337/MC-World-Explorer) 0.8.1，仅替换品牌图标、窗口标题与关于页文案，源码按 GPL-3.0 完整开放，上游署名见 [`UPSTREAM.md`](UPSTREAM.md)。功能、算法与三维渲染均来自上游，本分支不做功能改动。
+> **这是竹络（ChronLink）维护的分支**：基于 [`huang3337/MC-World-Explorer`](https://github.com/huang3337/MC-World-Explorer) 0.8.1，源码按 GPL-3.0 完整开放，上游署名见 [`UPSTREAM.md`](UPSTREAM.md)。功能、算法与三维渲染均来自上游，本分支不做功能改动。
 >
 > 本分支由 `MaoKeDei/ChronLink` 打包分发，随启动器安装到 `tools/MC-World-Explorer`。
 
